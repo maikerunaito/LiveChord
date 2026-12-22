@@ -3,6 +3,10 @@
 
 I built LiveChord so I could change songs onstage without reaching for a chart or scrolling through a PDF. One device on the Main track in Ableton Live 12 keeps the whole song visible in a floating window.
 
+![LiveChord showing the Weightless chord sheet beside the backing track in Ableton Live Arrangement View](LiveChord-Ableton.png)
+
+*LiveChord in Ableton Live. The floating window shows the song sections, chords, performance notes, tempo and capo position.*
+
 ## From backing track to chord sheet
 
 - **One track per song.** Select the backing track and LiveChord opens its prepared chart, even while playback is stopped.
@@ -17,7 +21,7 @@ For a clip named **After the Rain, 96 BPM**, the title matcher ignores the tempo
 
 ![Illustrative LiveChord chart for After the Rain, showing four sections, tempo, capo and performance cues](LiveChord-demo.png)
 
-*Illustrative layout using an original demo progression. The performance set and its charts are private.*
+*Illustrative layout using an original demo progression. This example is separate from the session shown above.*
 
 ## How it works
 
@@ -29,4 +33,4 @@ For a clip named **After the Rain, 96 BPM**, the title matcher ignores the tempo
 
 I tested the matching and display logic against a 24-song setup. All 97 automated checks passed for build 0.2.25, including simulated Live API events, chart selection, display rendering and packaging. These checks run outside Ableton Live.
 
-This repository documents the project. The device, source code, backing tracks and performance charts remain private.
+This repository documents the project. The device, source code, backing tracks and full chart library remain private.
